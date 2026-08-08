@@ -102,3 +102,27 @@ Dashboard / SQL Analysis
 Business Insights
     ↓
 Data-Driven Decisions
+
+
+---
+
+## 🎯 Currently Focused On
+
+- 📊 Building real-world Data Analytics projects
+- 🧠 Improving SQL and Power BI skills
+- 📈 Creating business-focused dashboards
+- 🐍 Strengthening Python for data analysis
+- 💼 Preparing for Data Analyst opportunities
+
+---
+
+## 📫 Connect With Me
+
+- 💼 [LinkedIn](www.linkedin.com/in/rohithgowda-dataanalyst)
+- 🐙 [GitHub](https://github.com/rohithgowda9901)
+
+📍 Bengaluru, Karnataka, India
+
+---
+
+⭐ Feel free to explore my repositories and projects.
